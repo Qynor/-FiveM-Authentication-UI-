@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>AUTHENTICATION BY QYNOR [FIVEM]</title>
+        <script type="importmap">
+            {
+                "imports": {
+                    "vue": "https://unpkg.com/vue@3/dist/vue.esm-browser.js"
+                }
+            }
+        </script>
+        <link rel="stylesheet" href="/src/css/styles.css" />
+        <link rel="stylesheet" href="/src/css/fonts.css" />
+    </head>
+    <body>
+        <div id="app">
+            <div v-if="isAuth" id="overlay"></div>
+            <auth-form v-if="isAuth"></auth-form>
+        </div>
+        <script type="module" src="js/main.js"></script>
+    </body>
+</html>
